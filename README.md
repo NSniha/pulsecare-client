@@ -7,7 +7,7 @@ It supports donor registration, donor search, blood donation request management,
 
 ## 🔗 Live Links
 - **Client Live Site:** https://pulsecare-client.netlify.app
-- **Server Live API:** (add after deploy)
+- **Server Live API:** https://pulsecare-server.onrender.com/
 
 ---
 
