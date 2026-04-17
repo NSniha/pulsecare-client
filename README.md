@@ -6,7 +6,7 @@ It supports donor registration, donor search, blood donation request management,
 ---
 
 ## 🔗 Live Links
-- **Client Live Site:** (add after deploy)
+- **Client Live Site:** https://pulsecare-client.netlify.app
 - **Server Live API:** (add after deploy)
 
 ---
@@ -89,5 +89,5 @@ The main goal of PulseCare is to provide a simple and recruiter-friendly interfa
 Create a file named `.env` inside `client/`:
 
 ```env
-VITE_SERVER_URL=http://localhost:5000
+VITE_SERVER_URL=https://pulsecare-client.netlify.app
 VITE_IMGBB_KEY=
