@@ -1,0 +1,32 @@
+{
+  "districts": [
+    {
+      "id": "13",
+      "name": "Dhaka",
+      "upazilas": [
+        "Dhanmondi",
+        "Mirpur",
+        "Savar",
+        "Tejgaon"
+      ]
+    },
+    {
+      "id": "22",
+      "name": "Chattogram",
+      "upazilas": [
+        "Pahartali",
+        "Panchlaish",
+        "Sitakunda"
+      ]
+    },
+    {
+      "id": "51",
+      "name": "Rajshahi",
+      "upazilas": [
+        "Boalia",
+        "Paba",
+        "Godagari"
+      ]
+    }
+  ]
+}

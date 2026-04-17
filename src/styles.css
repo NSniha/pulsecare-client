@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+.container-pc {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+.pc-card {
+  @apply bg-white border border-zinc-200 rounded-2xl shadow-sm;
+}
+
+.pc-btn {
+  @apply inline-flex items-center justify-center rounded-xl px-4 py-2 text-sm font-semibold transition;
+}
+
+.pc-btn-primary {
+  @apply pc-btn bg-pulse-700 text-white hover:bg-pulse-800 focus:outline-none focus:ring-4 focus:ring-pulse-200;
+}
+
+.pc-btn-ghost {
+  @apply pc-btn bg-transparent text-zinc-900 hover:bg-zinc-100 border border-zinc-200;
+}
+
+.pc-input {
+  @apply w-full rounded-xl border border-zinc-200 bg-white px-3 py-2 text-sm outline-none focus:ring-4 focus:ring-pulse-100 focus:border-pulse-400;
+}
+
+.pc-select {
+  @apply pc-input pr-10;
+}
+
+.pc-badge {
+  @apply inline-flex items-center rounded-full bg-pulse-50 text-pulse-800 border border-pulse-200 px-3 py-1 text-xs font-semibold;
+}
+
+.pc-link {
+  @apply text-pulse-700 hover:text-pulse-800 font-semibold;
+}
